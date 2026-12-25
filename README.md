@@ -141,7 +141,7 @@ Evidence retrieval uses sources and services including:
 - PubMed
 - General web search
 
-The cross-encoder `cross-encoder/ms-marco-MiniLM-L-6-v2` is used for evidence passage reranking.
+The cross-encoder model, cross-encoder/ms-marco-MiniLM-L-6-v2, is used for evidence passage reranking.
 
 Qwen2.5-7B-Instruct is used for claim analysis and evidence stance classification.
 
