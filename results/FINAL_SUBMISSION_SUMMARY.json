@@ -1,0 +1,21 @@
+{
+  "total_videos": 10,
+  "successful_classifications": 10,
+  "verdict_distribution": {
+    "Correct": 8,
+    "Unverifiable": 2
+  },
+  "automated_predictions": true,
+  "independent_accuracy_validated": false,
+  "accuracy": null,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "limitations": [
+    "LLM-based semantic verification",
+    "Retrieved evidence coverage limitations",
+    "Source reliability not independently validated",
+    "TAIGR trust inference reported separately",
+    "No independent ground-truth evaluation"
+  ]
+}
