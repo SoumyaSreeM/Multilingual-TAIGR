@@ -224,7 +224,6 @@ Multilingual-TAIGR/
     ├── consolidated_taigr_results.csv
     ├── FINAL_SUBMISSION_SUMMARY.json
     ├── FINAL_TAKEAWAY_VERIFICATION_TABLE.csv
-    ├── evidence_reliability_audit.csv
     └── trust_aware_takeaway_results.csv
 ```
 
