@@ -215,9 +215,17 @@ Multilingual-TAIGR/
 ├── .gitignore
 │
 ├── MULTILINGUAL_TAIGR_IMPLEMENTATION.ipynb
+├── Multilingual_TAIGR__Project_Report.pdf
 │
-└── data/
-    └── video_sources.csv
+├── data/
+│   └── video_sources.csv
+│
+└── results/
+    ├── consolidated_taigr_results.csv
+    ├── FINAL_SUBMISSION_SUMMARY.json
+    ├── FINAL_TAKEAWAY_VERIFICATION_TABLE.csv
+    ├── evidence_reliability_audit.csv
+    └── trust_aware_takeaway_results.csv
 ```
 
 The implementation notebook contains the experimental workflow. The CSV file records the original input video URLs.
